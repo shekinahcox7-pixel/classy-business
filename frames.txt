@@ -1,0 +1,7 @@
+file 'frame1.jpg'
+duration 5
+file 'frame2.jpg'
+duration 5
+file 'frame3.jpg'
+duration 5
+file 'frame3.jpg'
