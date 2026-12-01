@@ -1,0 +1,14 @@
+CLASSY BUSINESS SUBMISSION 4 VALIDATION
+
+Files modified/added: index.html, workwear-guide.html, contact.html, styles.css, script.js, assets/media video/audio/poster/captions.
+
+Checklist status (code-level checks):
+- Unit H lists and navigation list: PASS (navigation list retained; ordered list retained; new unordered wardrobe list added).
+- Unit H table row/column spanning: PASS (rowspan and colspan present in guide table).
+- Unit I responsive layout/media queries: PASS (existing breakpoints plus additional responsive rules).
+- Unit J form text/email, select, textarea, checkbox, radio, labels: PASS (contact form).
+- Unit K generated content, visual feedback, gradient, shape, feature detection, transform, transition, animation: PASS (homepage style studio and CSS).
+- Unit L video/source/controls/poster/captions/fallback and audio controls: PASS (local media).
+- Unit M JavaScript variables, DOM access, function, listener, if statement, style update: PASS (script.js).
+
+Limitations: This report is code-level validation, not a full cross-browser manual test. The instructor's linked Independent Coding Project Expectations page and rubric were not provided for inspection. The contact form is a demo and does not send to a live database.
